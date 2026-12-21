@@ -45,4 +45,8 @@ results/reserved_summary.csv contains the public aggregate scores from the offic
 
 ## Demo video
 
-A historical explainer was recorded before the final reserved evaluation. It uses illustrative output and earlier results; it is not published here while public-sharing rights are unverified. For current results, use the table above and the official report.
+<a href="https://github.com/yasser1555/tiny-ai-coffee-doctor/releases/download/v17.4-portfolio.2/tiny_ai_coffee_doctor_v3.mp4"><img src="results/video-thumbnail.png" alt="Historical demonstration video — click to download" width="560"></a>
+
+**Historical demonstration:** This video was recorded before the final evaluation and includes illustrative outputs and earlier results. Subsequent experiments updated the research findings; use the verified three-seed, 502-image results above for the final evaluation.
+
+[Download the historical video](https://github.com/yasser1555/tiny-ai-coffee-doctor/releases/download/v17.4-portfolio.2/tiny_ai_coffee_doctor_v3.mp4) · [View the public research poster](results/coffee-research-poster.pdf)
