@@ -1,5 +1,7 @@
 # Tiny AI Coffee Doctor
 
+**Yasser Alassad — Lead Developer and Primary Technical Contributor.** Yasser carried out the technical development, programming, model implementation, training, experiments, optimization, testing, application development and research report preparation. Academic team members Umar Ayyash and Moataz Alahmadi contributed to the demonstration video and research poster.
+
 A completed educational research prototype for lightweight, CPU-based coffee leaf classification.
 
 <p><img alt="Completed" src="https://img.shields.io/badge/status-completed-2f6f4e"> <img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-blue"> <img alt="ONNX Runtime" src="https://img.shields.io/badge/runtime-ONNX%20Runtime-orange"></p>
@@ -7,7 +9,7 @@ A completed educational research prototype for lightweight, CPU-based coffee lea
 
 ## Repository guide
 
-The app/ directory contains the reviewed entry point, interface, configuration and dependency pins. Model weights are not included here; use the complete portable demo in the official repository to run it.
+The app/ directory contains the entry point, interface, configuration, dependency pins and the two ONNX models published in the official academic repository. Install the pinned dependencies and run `python app.py` from app/; see app/README.md for details.
 
 results/reserved_summary.csv contains the public aggregate scores from the official final report, not image-level records. The official repository also provides a development metrics and CPU archive verification script and its supporting evidence.
 
