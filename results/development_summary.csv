@@ -1,0 +1,5 @@
+model,bracol_n,bracol_macro_f1_mean_pct,bracol_macro_f1_sample_sd_pct,peruphyto_n,peruphyto_macro_f1_mean_pct,peruphyto_macro_f1_sample_sd_pct,onnx_size_mib,cpu_median_ms,peak_rss_mib
+M0 Small,219,81.42,0.80,998,69.40,10.99,5.82,1.862,67.16
+M1 + CBAM,219,81.07,0.92,998,71.11,19.40,5.98,1.964,67.57
+M2 selective INT8,219,80.81,1.46,998,71.25,19.11,4.29,1.918,66.26
+E4 channel only,219,81.00,2.56,998,68.89,11.48,5.98,1.946,67.48
