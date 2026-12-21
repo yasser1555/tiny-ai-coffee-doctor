@@ -1,7 +1,13 @@
-# Application source
+# Application
 
-This folder is a reviewed source showcase of the v17.4 application entry point, interface, configuration and dependency pins. It omits the ONNX model files and is not a standalone runnable package. The research page in static is a historical single-seed development snapshot, not the final reserved evaluation.
+This folder contains the v17.4 application entry point, interface, configuration, dependency pins and two ONNX models published in the official academic repository. The disease model is M2 Recovery v15 selective INT8; the optional severity model is separate.
 
-For the complete portable demo, use the official research repository: https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/tree/main/Tiny-AI-Coffee-Doctor/app/portable_demo_v17
+## Run locally
 
-Follow the run instructions in the portfolio README, open the local URL and choose one clear coffee-leaf image. The five scores are educational only; they do not establish independent field reliability and must not guide treatment decisions.
+Use Python 3.12. From this folder, create and activate a virtual environment, then run: python -m pip install -r requirements-win-py312.lock.txt
+
+Run python app.py --self-test to check the disease model hash, class order, signatures and synthetic inference. Start the server with python app.py and open http://127.0.0.1:8765/ in a browser. Choose one clear coffee-leaf image.
+
+The five scores are educational only. The app cannot verify that an input is a coffee leaf, and its results do not establish independent field reliability or justify treatment decisions. The research page reports the final three-seed reserved results.
+
+Official academic source and experimental evidence: https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project
