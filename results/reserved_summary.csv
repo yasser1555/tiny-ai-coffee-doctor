@@ -1,0 +1,8 @@
+model,accuracy_pct,macro_f1_pct
+MobileNetV3-Small FP32,97.94,98.14
+MobileNetV3-Small + CBAM,98.47,98.79
+MobileNetV3-Small + CBAM selective INT8,98.47,98.79
+Channel Attention Only,98.47,98.83
+MobileNetV3-Small INT8 without attention,97.94,98.14
+MobileNetV2 FP32,97.21,97.62
+Majority baseline,38.84,11.19
