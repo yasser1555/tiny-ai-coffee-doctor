@@ -11,3 +11,14 @@ development_summary.csv reports macro-F1 means and sample standard deviations ov
 ONNX size is in MiB. CPU medians and peak RSS are from the original eight-process, single-thread benchmark. A replay did not reproduce a latency gain for M2; quantization reduced storage without a consistent CPU speedup.
 
 Source and benchmark context: https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/blob/main/Tiny-AI-Coffee-Doctor/reports/Phase27/RESULTS.md
+
+
+## Official research artifacts
+The archived v15 notebook contains the matched CBAM recovery experiment and selective INT8 comparison; its original workspace and locked inputs are not distributed here:
+https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/blob/main/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/notebooks/CoffeeDoctor_CONTROLLED_COMPARISON_v15_AllInOne_EN.ipynb
+
+Historical development and efficiency figures (not the final reserved evaluation):
+https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/tree/main/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/figures
+
+Application screenshots:
+https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/tree/main/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/screenshots
